@@ -42,7 +42,7 @@ Open a browser and navigate to http://127.0.0.1:8000 (or the assigned port).
 PROGRAM:
 
 OUTPUT:
-
+<img width="456" height="495" alt="1" src="https://github.com/user-attachments/assets/6ded6305-c86f-4c87-8387-f3e1152bc523" />
 RESULT:
 
 The program for implementing simple webserver is executed successfully.
