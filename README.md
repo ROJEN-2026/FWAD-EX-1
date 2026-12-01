@@ -40,8 +40,13 @@ Step 10:
 Open a browser and navigate to http://127.0.0.1:8000 (or the assigned port).
 
 PROGRAM:
+<img width="412" height="525" alt="image" src="https://github.com/user-attachments/assets/9bf3bcbb-64a2-4ea0-9f08-44e6f78de152" />
+<img width="601" height="267" alt="image" src="https://github.com/user-attachments/assets/052fa170-6585-4275-8f63-73a31d88d19d" />
+
+
 
 OUTPUT:
+<img width="456" height="495" alt="image" src="https://github.com/user-attachments/assets/5e7cca97-3a73-4968-a3de-10702306ae0c" />
 
 RESULT:
 
