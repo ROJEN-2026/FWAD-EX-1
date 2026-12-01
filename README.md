@@ -43,6 +43,7 @@ PROGRAM:
 
 OUTPUT:
 
+<img width="1920" height="1080" alt="Screenshot (16)" src="https://github.com/user-attachments/assets/b7747958-13f0-444c-9a06-208b121767db" />
 RESULT:
 
 The program for implementing simple webserver is executed successfully.
